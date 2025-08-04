@@ -1,0 +1,6 @@
+python-telegram-bot==21.1
+mistralai==1.9.3
+requests==2.31.0
+Pillow==10.0.0
+pyshorteners==1.0.0
+Flask==3.0.0
